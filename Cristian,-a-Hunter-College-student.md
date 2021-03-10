@@ -14,6 +14,7 @@ Cristian uses his myDay dashboard on his laptop to keep everything related to hi
 Cristian can make myDay his day, ace midterms, organize his activities and enjoy himself in the process.
 
 **User Stories**
-1. As a student, I want to be able to access my calendar and manage events to organize myself.
+1. As a student, I need to be able to access my calendar and manage events to organize myself.
 1. As a student, I want to to be able to write small notes to myself or have a to-do list, to keep track of during my day without having to switch apps.
+1. As a student and commuter, I want to be able to listen to my Spotify playlists and control it while I plan out my day, without interchanging apps and getting distracted. 
  
