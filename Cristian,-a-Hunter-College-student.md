@@ -12,3 +12,8 @@ One day, Cristian realized that he has reached that time every student dreads - 
 Cristian uses his myDay dashboard on his laptop to keep everything related to his busy lifestyle on one page.  Since the Fall semester's weather always varies, his weather widget allows a quick check on what he should wear. He also uses the web application to keep a calendar widget, to-do list, and notepad/journal to maintain himself updated on what he needs to check on all in one screen. The dashboard allows him to avoid distraction by customizing it to what he only needs and therefore avoiding the risk of getting lost in social media when he goes on his phone while switching through applications. The system is not pure robot productivity, as Cristian can also add a music widget to connect his Spotify playlist to make sure he is interested in staying on his dashboard and doesn't have the temptation of checking his phone.
 
 Cristian can make myDay his day, ace midterms, organize his activities and enjoy himself in the process.
+
+**User Stories**
+1. As a teacher, I want to tell all members of my group when new information is available. 
+1. As a teacher, I need to be able to report who is attending a class trip so that the school maintains the required health and safety records.
+
