@@ -6,8 +6,8 @@ Daniel's experience in IT means that he yearns to learn new and upcoming technol
 
 ***
 
-##Scenarios
-###Cyber Attack
+## Scenarios
+### Cyber Attack
 Since Daniel is an IT project manager, his responsibilities consist of planning, budgeting, organizing and successfully executing the specific IT projects and goals. He likes to write down all his upcoming projects in details such as who needs to do what on his myDay journal and rank them based on their priorities. 
 
 On a Sunday evening, Daniel received a call no one likes to receive that the server-side of Bank of America is under attack by a group called The Nightmare. They are targeting the hundreds of thousands of users of Bank of America and their banking details. Since Daniel had already planned all his upcoming projects, server security upgrade was 2nd on his ranked list. So, he was able to go to his myDay journal and call the specific server-side developers and inform them with their respective tasks to tackle the immediate threat. Because of Daniel’s amazing planning and fast response, the developers were able to upgrade the security of the server in less than 3 hours hence saving 127,000 users banking details from the hackers.  
