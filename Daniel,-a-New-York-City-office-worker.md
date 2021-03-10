@@ -18,4 +18,19 @@ Daniel was successful because he had everything planned, written in details and 
 
 1. As an organized person, I want to be able to customize my myDay dashboard based on what I do and what I don’t. 
 2. As a product manager, I want to be able to write and organize my plans upfront without any other destructions.
-3. As a user, I want to be able to quickly login and refer to anything I been working on without having to go through all the other options. 
+3. As a user, I want to be able to quickly login and refer to anything I been working on without having to go through all the other options.
+
+
+###Pincer Movement
+Daniel is an IT Project Manager in New York City, working for Bank of America in one of their Manhattan offices. He has now taken an interest in his parent’s real estate business as they grow closer to retirement.
+
+Along with his day-to-day activities, Daniel composes all his responsibilities on several applications in order to has a clear separation between his career, who is now transitioning to a new ticketing system, and his real estate duties. His first real estate duty involves a family looking to move out, and Daniel takes this opportunity to use the vacancy to do a gut renovation of the home. With renovations and the transition in one of his departments, Daniel becomes overwhelmed by all the constant pings from different sources. A colleague recommends myDay in order to keep all of his responsibilities on one application. With its customizable dashboard, he would be able to notes and tasks in one place and be able to adjust how visible they are based on their priority level.
+
+Daniel creates and account and configures his dashboard to prioritize his duties during the transition of systems, while still allowing him to by notified by his renovation pings. The stress of both is significantly reduced and Daniel is able to achieve better results on both fronts. 
+He integrates myDay into his departments’ internal organizational tool, allowing the teams to have a more informal way of relaying information and deadlines to each other.
+
+**User Stories**
+1.	As a self-employed worker, I need to be able to keep track of multiple streams of information in a convenient way.
+2.	As a manager, I want to be able to have a system that is accessible to my team in order to easily streamline responsibilities.
+3.	As someone in tech, I want to be able to create a space where I can be updated by new technologies.
+
