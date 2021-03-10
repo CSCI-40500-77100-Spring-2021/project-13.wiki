@@ -1,7 +1,7 @@
 Welcome to the project-13 wiki!
 
 This is our personas wiki-page:
-* 
+* [Cristian, a Hunter College student](https://github.com/CSCI-40500-77100-Spring-2021/project-13/wiki/Cristian,-a-Hunter-College-student)
 * Daniel, a New York City office worker
 
 
