@@ -18,3 +18,17 @@ Cristian can make myDay his day, ace midterms, organize his activities and enjoy
 1. As a student, I want to to be able to write small notes to myself or have a to-do list, to keep track of during my day without having to switch apps.
 1. As a student and commuter, I want to be able to listen to my Spotify playlists and control it while I plan out my day, without interchanging apps and getting distracted. 
  
+
+### On a Short Break
+Cristian is a college student at Hunter College, and an Economics major. Majoring in Economics means writing research papers which take a long time to complete. It also means that when he gives himself a break, that break cannot be a long one. Luckily, he uses myDay, and myDay has saved him plenty of time in the past by keeping all the things he needs on his dashboard.
+
+He has spent the last few hours doing research for an economics paper, missing a basketball game in the process. Luckily, during his three-minute break, he was able to open his myDay dashboard and see the results of the game. MyDay comes with a widget which allows users to keep up with the sports they want to, which serves Cristian’s needs. He was satisfied to see his team win, but he was not satisfied with the placement of the sports widget. He was also not satisfied with how small the widget was. These were issues that bothered him every time he would open up myDay.
+
+Left with only two minutes for the remainder of his break, he remembered there was supposed to be some big news related to anime. He looked at the new widget on the myDay dashboard before leaving it and opening a new tab to find the news. He never used the news widget available on the dashboard and found it practically useless. It does not let him customize his news feed in any way, and essentially just takes up space on his dashboard with news about things he does not care about. Cristian ends up having to spend time outside of myDay for a feature which should have been included. He ends up having wasted the remainder of his break looking up news of anime on the internet.
+
+Cristian enjoys what myDay offers, but he sees many missing features which could save time and make the experience more enjoyable.
+
+**User Stories**
+1. As a fan of sports, I need a sports widget on my dashboard which allows me to see the game results of teams that I follow.
+2. As a user, I want to have the ability to resize and move widgets on the dashboard as I wish.
+3. As a user, I need a news widget which I can customize to only show the news which I am interested in.
