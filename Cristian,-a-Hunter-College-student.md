@@ -4,7 +4,7 @@ Cristian's experience as a busy student means that he is constantly using techno
 
 ***
 ## Scenarios
-###Midterms
+### Midterms
 Cristian is a college student at Hunter College, majoring in Economics during the Fall 2023 semester. He struggles to keep up his day to day activities as he sometimes feels overwhelmed in handling all of his daily tasks. 
 
 One day, Cristian realized that he has reached that time every student dreads - midterms week - his workload increases as his five classes give him homework, or exams to prepare for. His co-workers also call out sick during the week so he is unable to take time off. To add to his stressful situation, his parents request his help to go collect the payment of the lessee. 
