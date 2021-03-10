@@ -21,7 +21,7 @@ Daniel was successful because he had everything planned, written in details and 
 3. As a user, I want to be able to quickly login and refer to anything I been working on without having to go through all the other options.
 
 
-###Pincer Movement
+### Pincer Movement
 Daniel is an IT Project Manager in New York City, working for Bank of America in one of their Manhattan offices. He has now taken an interest in his parent’s real estate business as they grow closer to retirement.
 
 Along with his day-to-day activities, Daniel composes all his responsibilities on several applications in order to has a clear separation between his career, who is now transitioning to a new ticketing system, and his real estate duties. His first real estate duty involves a family looking to move out, and Daniel takes this opportunity to use the vacancy to do a gut renovation of the home. With renovations and the transition in one of his departments, Daniel becomes overwhelmed by all the constant pings from different sources. A colleague recommends myDay in order to keep all of his responsibilities on one application. With its customizable dashboard, he would be able to notes and tasks in one place and be able to adjust how visible they are based on their priority level.
