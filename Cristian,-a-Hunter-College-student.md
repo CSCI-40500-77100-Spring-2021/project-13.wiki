@@ -14,6 +14,6 @@ Cristian uses his myDay dashboard on his laptop to keep everything related to hi
 Cristian can make myDay his day, ace midterms, organize his activities and enjoy himself in the process.
 
 **User Stories**
-1. As a teacher, I want to tell all members of my group when new information is available. 
+1. As a student, I want to be able to access my calendar and manage events to organize myself.
 1. As a teacher, I need to be able to report who is attending a class trip so that the school maintains the required health and safety records.
 
