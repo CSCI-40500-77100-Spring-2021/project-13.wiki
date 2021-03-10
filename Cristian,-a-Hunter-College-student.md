@@ -15,5 +15,5 @@ Cristian can make myDay his day, ace midterms, organize his activities and enjoy
 
 **User Stories**
 1. As a student, I want to be able to access my calendar and manage events to organize myself.
-1. As a teacher, I need to be able to report who is attending a class trip so that the school maintains the required health and safety records.
-
+1. As a student, I want to to be able to write small notes to myself or have a to-do list, to keep track of during my day without having to switch apps.
+ 
