@@ -13,7 +13,6 @@ On a Sunday evening, Daniel received a call no one likes to receive that the ser
 Daniel was successful because he had everything planned, written in details and organized on his myDay dashboard which saved him the hassle of planning and executing while the hackers were stealing the users banking information. 
 
 **User Stories**
-
 1. As an organized person, I want to be able to customize my myDay dashboard based on what I do and what I don’t. 
 2. As a product manager, I want to be able to write and organize my plans upfront without any other destructions.
 3. As a user, I want to be able to quickly login and refer to anything I been working on without having to go through all the other options.
