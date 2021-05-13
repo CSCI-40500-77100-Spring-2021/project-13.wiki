@@ -21,4 +21,4 @@ Both Posts and Query Services are called asynchronously from myDay React App.
 ***
 ### How to communicate with the Query Service?
 All the services are hosted on Vercel and the Query Service REST API link is: https://myday-query.vercel.app/posts. 
-To communicate using curl, type the following on your terminal: `curl -v https://myday-query.vercel.app/posts`
+To communicate using curl, type the following command on your terminal: `curl -v https://myday-query.vercel.app/posts`
