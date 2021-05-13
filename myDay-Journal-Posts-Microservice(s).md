@@ -4,7 +4,7 @@ So, in our product (myDay) we have a Journal section where users can post pretty
 ![Microservice Diagram](https://github.com/CSCI-40500-77100-Spring-2021/project-13/blob/master/images/microservice-diagram.png)
 
 ### Explanation
-In the diagram, there's a lot of stuff going on. So, let's break it down. If we look in the middle section, we see 2 different (micro) services. Posts Service is in the charge of making new posts, editing an existing post or deleting it. Query Service on the other hand, only used for retrieving the posts. OK, but how do they work? And what's the point? Let's go through an example:
+In the diagram, there's a lot of stuff going on. So, let's break it down. If we look in the middle section, we see two different (micro) services. Posts Service is in the charge of making new posts, editing an existing post or deleting it. Query Service on the other hand, only used for retrieving the posts. OK, but how do they work? And what's the point? Let's go through an example:
 
 1. When a user makes a new post or edit or delete an existing post, myDay React App calls (asynchronous [POST]) the Posts Service to take the post and save it in its own database, and send the same data to the Query Service with an event.
 2. Then the Posts Service reports to the Event-Bus that, "Hey, someone made a new post!". 
