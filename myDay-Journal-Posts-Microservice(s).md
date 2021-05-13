@@ -17,4 +17,4 @@ So, what's the point of having one service for POST and one service for GET requ
 ***
 ### How to communicate with the Query Service?
 All the services are hosted on Vercel and the Query Service REST API link is: https://myday-query.vercel.app/posts.
-To communicate via curl, type the following on your terminal `curl -v https://myday-query.vercel.app/posts`
+To communicate using curl, type the following on your terminal `curl -v https://myday-query.vercel.app/posts`
