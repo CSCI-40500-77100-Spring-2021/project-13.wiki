@@ -14,6 +14,8 @@ In the diagram, there's a lot of stuff going on. So, let's break it down. If we 
 
 So, what's the point of having one service for POST and one service for GET requests? Well, since this is such a small app it looks over complicated. But, imagine if we have a Comments Service, where users can make comments on the posts. Then to get the posts, we need to call the Posts Service and to get the comments we need to call the Comments Service, so two different calls just to get the data back to the user, which is not that efficient. So, the Query Service takes both the posts and comments associated with each post, and save it all under one database. And with one single call from the myDay React App, it sends all the posts and comments associated with each post back to the user.
 
+Each microservices are lightweight, self-contained and has its own database. 
+
 Both Posts and Query Services are called asynchronously from myDay React App.
 
 ***
