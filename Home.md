@@ -7,4 +7,7 @@ Personas Wiki page:
 Microservices Wiki page:
 * [myDay Microservices](https://github.com/CSCI-40500-77100-Spring-2021/project-13/wiki/myDay-Journal-Posts-Microservice(s))
 
+Security page:
+* [myDay Security](https://github.com/CSCI-40500-77100-Spring-2021/project-13/wiki/myDay-Security)
+
 
